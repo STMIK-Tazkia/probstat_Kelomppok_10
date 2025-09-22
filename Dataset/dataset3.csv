@@ -1,0 +1,79 @@
+﻿Nama,Jenis Kelamin,Nama Perguruan Tinggi,Jurusan,Semester,Genre Buku Yang Sering Dibaca,Jumlah Buku yang dibaca dalam 1 bulan,Alasan membaca buku,Tempat membaca buku,Durasi Membaca Buku Perhari,Tingkat Kegemaran Baca Buku.( Pilih Skalanya)
+Praha,Laki-laki,Universitas Muhammadiyah Kendari,Teknik Sipil,dua,Fantasi,2 Buku,Pengetahuan,Rumah,2 jam,skala 7-9
+Arkana,Laki-laki,Universitas Muhammadiyah Kendari,Teknik Sipil,dua,Mistreri,1 Buku,Hiburan,Kos,1 jam,skala 4-6
+Unang Riastuti,Perempuan,Universitas Haluoleo,Ilmu Administrasi Negara,enam,Horor,2 Buku ,Hiburan,Rumah,2 jam,skala 7-9
+Ade Firmansyah,Laki-laki,Universitas Sulawesi Tenggara,Teknik pertambangan,dua,Fiksi,Jarang membaca,Hiburan,Rumah,1 menit,skala 1-3
+Areszian wira Pratama,Laki-laki,Universitas Muhammadiyah Kendari,Sistem teknologi dan informasi,dua,Sains-fiksi,1 Buku,Hiburan,Kos,30 menit,skala 4-6
+Nani,Perempuan,Universitas Halu Oleo,Pendidikan Biologi,enam,Pendidikan,1 Buku,Pengetahuan,Rumah,30 menit,skala 1-3
+safarudin,Laki-laki,universitas haluoleo,Ilmu Administrasi Negara,empat,filsafat,2 Buku ,Pengetahuan,taman,2 jam,skala 10
+Shelvi Amalia Pratiwi,Perempuan,Universitas Halu Oleo,Ilmu Administrasi Negara,dua,Self improvement,1 Buku,Motivasi dan pengetahuan,Perpustakaan,30 menit,skala 7-9
+Pradita Sri Artian,Perempuan,Universitas Halu Oleo,Ilmu Ilmu Administrasi Negara,enam,Romansa,1 Buku,Hiburan,Rumah,2 jam,skala 4-6
+suchi maharani dewi,Perempuan,Institut Agama Islam Negeri Kendari,pendidikan agama islam,enam,Pendidikan,1 Buku,Belajar,Perpustakaan,30 menit,skala 1-3
+Fais ode,Laki-laki,Universitas Halu Oleo,Teknik geologi,empat,Fiksi,3 Buku,Belajar,Rumah,5 jam,skala 7-9
+Harnelia,Perempuan,Universitas Halu Oleo,Teknik Informatika,dua,Romansa,1 Buku,Hiburan,di mana saja,10 menit,skala 1-3
+Yudhy,Laki-laki,Universitas Halu Oleo,Teknik Informatika,dua,NonFiksi,1 Buku,Pengetahuan,Rumah,10 menit,skala 7-9
+Husnul khalifah,Perempuan,Universitas Halu Oleo,Teknik Geologi,empat,Romansa,Tidak Membaca Buku,Hiburan,Rumah,Jarang,skala 1-3
+Paceratu,Laki-laki,Universitas Halu Oleo,Teknik Informatika,dua,Fiksi,10 buku,Hiburan,Rumah,1 jam,skala 4-6
+Rona saraswana,Perempuan,Universitas Halu oleo,Teknik geologi,empat,Petualangan,2 Buku ,Pengetahuan,Rumah,30 menit,skala 7-9
+Jabal Nur,Laki-laki,Universitas halu oleo,Teknik Informatika,dua,NonFiksi,1 Buku,Pengetahuan,Rumah,10 menit,skala 1-3
+Nabila Nurhidayati H,Perempuan,Universitas Halu Oleo,Pendidikan Biologi,empat,Fiksi,1 Buku,Hiburan,Rumah,lebih dari 4 jam,skala 7-9
+Putri Adelia Ramadani,Perempuan,Institut Agama Islam Negeri Kendari,Pendidikan Agama Islam,tiga,Pendidikan,2 Buku ,Pengetahuan & belajar,Perpustakaan,4 jam ,skala 1-3
+Suci wulandari,Perempuan,Universitas haluoleo,Teknik informatika,dua,filsafat,1 Buku,Pengetahuan dan hiburan,Rumah,lebih dari 4 jam,skala 7-9
+Ahmad Syahroni,Laki-laki,Universitas Muhammadiyah Kendari,Sistem teknologi dan informasi,empat,Fantasi,2 Buku ,Hiburan,Kos,1 jam,skala 7-9
+Dian Nuraini,Perempuan,Universitas Halu Oleo,Ilmu Administrasi Negara,enam,Pendidikan,3 buku,Belajar,Kampus,2 jam,skala 4-6
+Hadi Kurniawan,Laki-laki,Universitas Sulawesi Tenggara,Teknik pertambangan,tiga,Fiksi,1 Buku,Hiburan,Rumah,30 menit,skala 7-9
+Ratna Sari,Perempuan,Universitas Muhammadiyah Kendari,Sistem Teknologi Dan Informasi,lima,Nonfiksi,4 Buku,Pengetahuan,Perpustakaan,1 jam,skala 4-6
+Joko Susanto,Laki-laki,Universitas Muhammadiyah Kendari,Teknik Pertambangan,dua,Misteri,2 Buku ,Hiburan,Rumah,45 menit,skala 1-3
+Sinta Puspita,Perempuan,Institut Agama Islam Negeri Kendari,pendidikan agama islam,tujuh,Fiksi,1 Buku,Hiburan,Kos,30 menit,skala 7-9
+Ardi Prasetyo,Laki-laki,Universitas Sulawesi Tenggara,Teknik pertambangan,empat,Fantasi,3 Buku,Hiburan,Perpustakaan,1 jam,skala 4-6
+Rina Wati,Perempuan,Universitas Muhammadiyah Kendari,Sistem Teknologi Dan Informasi,enam,Sains Fiksi,2 Buku ,Pengetahuan,Kampus,2 jam,skala 7-9
+Rizal Saputra,Laki-laki,Universitas Muhammadiyah Kendari,Sistem teknologi dan informasi,satu,Petualangan,1 Buku,Hiburan,Kos,30 menit,skala 1-3
+Nindy Ayu Fitri,Perempuan,Institut Agama Islam Negeri Kendari,pendidikan agama islam,tiga,Nonfiksi,5 Buku,Pengetahuan,Perpustakaan,1 jam,skala 4-6
+Budi Santoso,Laki-laki,Universitas Sulawesi Tenggara,Teknik Pertambangan,lima,Horor,1 Buku,Hiburan,Rumah,45 menit,skala 7-9
+Ira Ayu Lestari,Perempuan,Universitas Halu Oleo,Pendidikan Biologi,dua,Fiksi,3 Buku,Hiburan,Kos,2 jam,skala 4-6
+Ridwan Maulana,Laki-laki,Universitas Muhammadiyah Kendari,Sistem teknologi dan informasi,enam,Misteri,2 Buku ,Hiburan,Perpustakaan,1 jam,skala 7-9
+Siti Nuraini,Perempuan,Universitas Halu Oleo,Ilmu Administrasi Negara,empat,Nonfiksi,4 Buku,Pengetahuan,Kampus,30 menit,skala 4-6
+Andy Prasetyo,Laki-laki,Universitas Sulawesi Tenggara,Teknik pertambangan,tiga,Sains Fiksi,2 Buku,Pengetahuan,Rumah,2 Buku jam,skala 7-9
+Dina Kartika,Perempuan,Universitas Muhammadiyah Kendari,Sistem Teknologi Dan Informasi,tujuh,Fiksi, 3 Buku,Belajar,Perpustakaan,1 jam,skala 4-6
+Hendra Kusuma,Laki-laki,Universitas Muhammadiyah Kendari,Teknik Pertambangan,empat,Petualangan,1 Buku,Hiburan,Kos,30 menit,skala 1-3
+Sari Rahayu,Perempuan,Institut Agama Islam Negeri Kendari,pendidikan agama islam,satu,Nonfiksi,1 buku,Pengetahuan,Kampus,45 menit,skala 1-3
+Dodi Setiawan,Laki-laki,Universitas Sulawesi Tenggara,Teknik pertambangan,dua,Fantasi,4 Buku,Hiburan,Rumah,2  jam,skala 7-9
+Amalia Putri,Perempuan,Universitas Muhammadiyah Kendari,Sistem Teknologi Dan Informasi,lima,Romansa,2 Buku,Hiburan,Perpustakaan,30 menit,skala 4-6
+Joko Wibowo,Laki-laki,Universitas Muhammadiyah Kendari,Sistem teknologi dan informasi,tujuh,Misteri,3 Buku,Hiburan,Kos,1 jam,skala 7-9
+Lina Susanti,Perempuan,Universitas Halu Oleo,Ilmu Administrasi Negara,lima,Nonfiksi,2 Buku,Pengetahuan,Kampus,45 menit,skala 4-6
+Rian Prasetya,Laki-laki,Universitas Sulawesi Tenggara,Teknik Pertambangan,satu,Sains Fiksi,1 Buku,Belajar,Rumah,30 menit,skala 1-3
+Siti Nur Azizah,Perempuan,Universitas Halu Oleo,Pendidikan Biologi,empat,Fiksi,5 Buku,Hiburan,Perpustakaan,2 jam,skala 7-9
+Rizky Firmansyah,Laki-laki,Universitas Muhammadiyah Kendari,Sistem teknologi dan informasi,tiga,Misteri,2 Buku,Pengetahuan,Kos,1 jam,skala 4-6
+Dwi Prasetyo,Laki-laki,Institut Agama Islam Negeri Kendari,pendidikan agama islam,dua,Nonfiksi,1 Buku,Belajar,Kampus,45 menit,skala 1-3
+Maya Dewi,Perempuan,Universitas Sulawesi Tenggara,Teknik pertambangan,enam,Fiksi,3 Buku,Hiburan,Rumah,1 jam,skala 7-9
+Ahmad Kurniawan,Laki-laki,Universitas Muhammadiyah Kendari,Sistem Teknologi Dan Informasi,empat,Fantasi,4 Buku,Hiburan,Perpustakaan,2 jam,skala 7-9
+Siska Putri,Perempuan,Universitas Muhammadiyah Kendari,Teknik Pertambangan,tujuh,Petualangan,1 Buku,Hiburan,Kos,30 menit,skala 1-3
+Imam Santoso,Laki-laki,Institut Agama Islam Negeri Kendari,pendidikan agama islam,empat,Fiksi,2 Buku,Hiburan,Kampus,45 menit,skala 4-6
+Kurniawati,Perempuan,Poltekkes Kemenkes Kendari,Analis Kesehatan,lima,Fantasi,2 Buku,Hiburan,Rumah,5- 10 menit,skala 4-6
+Nur Zahrawani.A,Perempuan,Institut Agama Islam Negeri Kendari,Pendidikan Agama Islam,tujuh,Fiksi,3 Buku,Hiburan,Rumah,7 jam,skala 10
+Dewi Sarianti,Perempuan,Universitas halu oleo,Gizi,empat,Pendidikan,1 Buku,Pengetahuan,Rumah,2 jam,skala 7-9
+Lidya Eka Saputri,Perempuan,Institut Agama Islam Negeri Kendari,Pendidikan Bahasa Arab,enam,Semua,2 buku,Pengetahuan,Rumah,50 menit,skala 7-9
+Wilda Rahma Riskika,Perempuan,Universitas Halu Oleo,Teknik Informatika,dua,Sains-fiksi,2 Buku,Pengetahuan,Rumah,1 jam,skala 4-6
+Samsinar,Perempuan,Universitas halu oleo,Ilmu administrasi negara,dua,NonFiksi,1 Buku,Pengetahuan,Rumah,20 menit,skala 1-3
+Rysca Dytha Maola Kadang,Perempuan,Poltekkes kemenkes kendari,TLM,lima,Puisi,1 Buku,Hiburan,Rumah,30 mnt,skala 7-9
+Nurrahma,Perempuan,Institut Agama Islam Negeri Kendari,Ekonomi syariah,dua,Pendidikan,1 Buku,Pengetahuan,Rumah,20 menit,skala 7-9
+Parulian,Laki-laki,Universitas Halu Oleo,Ilmu Administrasi Negara,dua,Pendidikan,2 Buku,Belajar,Rumah,2 jam,skala 4-6
+Tantri,Perempuan,Universitas Halu Oleo,Ilmu Administrasi Negara,enam,Fiksi,1 Buku,Hiburan,Rumah,1 jam,skala 4-6
+Safarudin,Laki-laki,Universitas Halu Oleo,adm,empat,Pendidikan,3 Buku,Pengetahuan,Kampus,1 jam,skala 10
+Adam Fazly,Laki-laki,Poltekkes Kemenkes Kendari,TLM,tiga,Mistreri,Jarang membaca,Melatih agar tdk kaku saat berbicara,Dimanapun kecuali Di WC,30 menit,skala 1-3
+Kurnia sopian sauri,Laki-laki,Universitas Halu Oleo,Ilmu Administrasi,enam,Pendidikan,2 Buku,Pengetahuan,Perpustakaan,5 menit,skala 1-3
+Firman,Laki-laki,Universitas Haluoleo,Akuntansi,enam,Fiksi,1 Buku,Hiburan,Rumah,30 menit,skala 7-9
+Nasrawati,Perempuan,Institut Agama Islam Negeri Kendari,Pendidikan agama islam,Empat,Fiksi,2 Buku,Pengetahuan,Rumah,2 jam,skala 10
+RIHANA AFRADILLAH,Perempuan,Poltekkes Kemenkes Kendari,TEKNOLOGI LABORATORIUM MEDIS,tiga,Fantasi,1 Buku,Hiburan,Rumah,3 jam,skala 4-6
+irfan,Laki-laki,Universitas Haluoleo,Teknik Informatika,dua,Puisi,1 Buku,Pengetahuan,Rumah,2 menit,skala 1-3
+La ode yaldi hamusu,Laki-laki,Poltekkes Kemenkes Kendari,TLM,tiga,Pendidikan,3 Buku,Pengetahuan,Perpustakaan,20 menit,skala 4-6
+Yun Muntarti,Perempuan,Universitqs halu oleo,Teknik informatika,dua,Mistreri,3 Buku,Pengetahuan,Rumah,30 menit,skala 4-6
+Alam Jaya,Laki-laki,Institut Agama Islam Negeri Kendari,PGMI,tujuh,NonFiksi,2 Buku,Pengetahuan,Rumah,30 Menit,skala 7-9
+Melanie Puteri Sharon,Perempuan,Universitas Halu Oleo,Ilmu Komunikasi,enam,Fiksi,1 Buku,Hiburan,Rumah,15 menit,skala 1-3
+Elfira syakib,Perempuan,Institut Agama Islam Negeri Kendari,Ilmu Al-Qur'an dan tafsir,satu,Petualangan,1 Buku,Hiburan,Rumah,30 menit,skala 4-6
+Rayhan Suci Nurtyas,Perempuan,Poltekkes Kemenkes Kendari,Teknologi laboratorium medis,tiga,Fiksi,3 Buku,Hiburan,Rumah,lebih dari 4 jam,skala 10
+barel taswir,Laki-laki,universitas Haluoleo,ilmu kesejahteraan sosial,enam,NonFiksi,1 Buku,Belajar,Rumah,15 menit,skala 4-6
+Reza Andhika,Laki-laki,Universitas Muhammadiyah Kendari,Manajemen,empat,Pendidikan,1 Buku,Pengetahuan,Rumah,30 menit,skala 1-3
+Gayatri putri f.l,Perempuan,Poltekes kemenkes kendari,Teknologi laboratorium medis,lima,Fiksi,1 Buku,Hiburan,Rumah,30 menit,skala 1-3
+Hermila astuti,Perempuan,Universitas Muhammadiyah kendari,Manajemen,empat,Petualangan,1 Buku,Hiburan,Rumah,20 menit,skala 4-6
+Nailah,Perempuan,Poltekkes Kemenkes Kendari,Teknologi laboratorium medis,lima,NonFiksi,2 Buku,Hiburan,Rumah,1 jam,skala 7-9
